@@ -1,0 +1,33 @@
+const units=['ABC Corner','My Family','Garden','Water','Field','School','Playground','City'],pages=['6–13','14–27','28–43','44–57','58–71','72–85','86–101','102–120'],words=[
+'Apple Ball Cock Duck Egg Fish Girl Hat Iron Jeep Kite Ladder Mango Nest Owl Parrot Queen Rose Snake Tiger Umbrella Van Woman X-ray Yak Zebra',
+'Mother Father Daughter Son Grandmother Grandfather',
+'Flowers Birds Honeybee Feed Fly Sunflower Animals Plants Leaf Tree',
+'River Pond Sea Shore Ship Well Drop Fish Coconut',
+'Field Farmer Plant Hut Fruits Seeds Vegetables Spade Basket Fence Sickle Pickaxe',
+'Teacher Student Blackboard Chalk Dustbin Diary Assembly Flag',
+'Playground Run Jump Throw Swing Whistle Player Boot',
+'Hospital Bank Policeman Toys Bridge Shops'].map(s=>s.split(' '))
+const poems=[null,
+"Thanks God|Thanks God, thanks God|Let’s fly high.|Thanks God, thanks God|Let’s fly high.|I am lucky to have a loving mother|I am lucky to have a caring father|Grandpa and grandma are dear to me|My brother, my sister near to me.|Thanks God, thanks God|Let’s fly high.",
+"Butterfly|Butterfly butterfly|Hi butterfly.|Come with me|And play with me.|Honeybee honeybee|Hi honeybee.|Hum with me|And sing with me.|Let’s play let’s fly|Green grass around.",
+"Water|Wow! Wow! Water|Water everywhere.|Rain rain rain|Drop drip drop.|Water in the ponds|Rivers wells streams.",
+"Green Field|Look, look, look|Look Baba look.|Ha... ha... ha...|What a scene to look.|Field is green|Crops are grown.|Fruits are sweet|The farmer is wet.|Ha... ha... ha...|What a scene to look.",
+"Weekdays|Every week has seven days|Monday, Tuesday, Wednesday.|Monday is the first day|Thursday, Friday, Saturday.|I go to school every day|Sunday is the holiday|Ha... ha... ha... ha... ha...",
+"Laya... Laya... Le|Ding... Dong... Bell,|Ho! Laya... Laya... Le.|Ball... goal... roll,|Ho! Laya... Laya... Le.|Boot... shoot... hoot,|Ho! Laya... Laya... Le.|Hit... kit... pit,|Ho... Laya... Laya... Le.|Let’s sing a song,|Ho! Laya... Laya... Le.",
+"Bing... Bong...|Bing... bong... bing... bong|Horn of the bus.|Ping... pong... ping... pong|Horn of the car.|Let’s walk, let’s move|Let’s cross the road.|Black road white lines|Zebra lines on the road.|Fast cars... slow carts|All on the road.|Be careful... Be careful|While being on the road."]
+const lessons=[null,
+["I am Raheem. My father is Basheer. My mother is Amina. My sister is Bushra. We are a loving family. We are four.",
+"Who is Raheem’s mother?|Amina|Bushra|Basheer","Bushra is my ___.|sister|father|brother","How many people are in the family?|Four|Two|Six","We ___ a loving family.|are|is|am"],
+["The fox is near the hut. The girl is far from the hut. This is a green leaf. That is a big mango tree.",
+"Who is near the hut?|The fox|The girl|A boy","The girl is ___ from the hut.|far|near|in","I have ___ orange.|an|a|two","___ is a green leaf.|This|These|Those","I see ___ rabbit.|a|an|three"],
+["These are apples. Those are mangoes. The balls are in the box. The balloons are under the table. A ship moves on the water.",
+"Where are the balls?|In the box|On the table|At school","The balloons are ___ the table.|under|in|above","___ are apples here.|These|This|That","What moves on the water?|A ship|A bus|A boot"],
+["A farmer is working in the field. A woman is planting seeds. A squirrel is climbing a coconut tree. Hashim is going to school with his father.",
+"Who is in the field?|A farmer|A teacher|A doctor","What is the woman planting?|Seeds|Books|Baskets","Where is Hashim going?|To school|To the shop|To the river","The squirrel is ___ a tree.|climbing|reading|writing"],
+["My teacher is Ms. Ayisha. She teaches English. We sit on a bench. The teacher writes with chalk. We read books every day. I go to school at nine o’clock.",
+"Who teaches English?|Ms. Ayisha|Hashim|Raheem","What does the teacher write with?|Chalk|A bench|A basket","___ is our teacher.|She|We|They","Which day comes after Tuesday?|Wednesday|Monday|Sunday","When do I go to school?|Nine o’clock|Five o’clock|Six o’clock"],
+["We play cricket, football and tennis. In cricket, we hit the ball with a bat. Two girls are playing tennis. The ball is above the net. A shoe is below the net.",
+"What do we hit a cricket ball with?|A bat|A boot|A whistle","The girls are playing tennis. ___ are players.|They|She|He","Where is the ball?|Above the net|Below the net|In the box","The shoe is ___ the net.|below|above|behind","The players have boots. These are ___ boots.|their|they|we"],
+["My house is behind the hospital. I buy vegetables, rice and fruits from the shops. The roads are very clean. My father has a shop in the city. He sells watches.",
+"Where is my house?|Behind the hospital|In the bank|On the bridge","What does my father sell?|Watches|Toys|Rice","The roads ___ clean.|are|is|am","I buy fruit from the ___.|shops|hospital|bridge","You want help. What can you say?|Can you help me, please?|Good night!|I like rice."]]
+const build=[null,['I am Raheem','My mother is Amina','We are a loving family'],['This is a flower','That is a tree','The fox is near the hut'],['These are apples','Those are mangoes','The balls are in the box'],['The farmer is working','A woman is planting seeds','Hashim is going to school'],['She teaches English','We sit on a bench','We read books every day'],['They are playing tennis','The ball is above the net','We play cricket'],['This is my city','He sells watches','My house is behind the hospital']]
